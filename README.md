@@ -5,7 +5,7 @@ students track everyday spending. Instead of relying on memory or scattered
 notes, users can log each purchase, see where their money is going, and check
 how much of their monthly budget is left.
 
-# Features
+## Features
 
 - **Add Expense** – record an amount, category and description
 - **View Expenses** – list all saved entries with serial numbers
@@ -14,14 +14,24 @@ how much of their monthly budget is left.
 - **Monthly Budget Status** – set a budget, view the remaining amount, and get
   a warning if you overspend
 
-# Built With
+## Built With
 
 - Python 3 (standard library only: `json`, `os`)
 - Concepts: functions, lists, dictionaries, loops, conditionals, file handling
   and exception handling
 
-# How It Works
+## How It Works
 
 Expenses are stored as a list of dictionaries and saved to `expenses.json`, so
 your data persists between runs. Invalid input (such as non-numeric amounts) is
 handled with `try/except`.
+
+## Getting Started
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
+   cd YOUR_REPO
+
+2. Run the program:
+   python ExpenseTracker.py
