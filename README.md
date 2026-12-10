@@ -33,4 +33,5 @@ handled with `try/except`.
    git clone https://github.com/Soozled-Harshit/python_expense_tracker
 
 2. Run the program:
+   '''bash
    python ExpenseTracker.py
