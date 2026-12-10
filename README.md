@@ -30,8 +30,7 @@ handled with `try/except`.
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/Soozled-Harshit/YOUR_REPO.git
-   cd YOUR_REPO
+   git clone https://github.com/Soozled-Harshit/python_expense_tracker
 
 2. Run the program:
    python ExpenseTracker.py
